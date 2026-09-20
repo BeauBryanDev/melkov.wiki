@@ -7,9 +7,7 @@ generator, a museum API client, or a local database lookup. The orchestrator
 never fabricates domain-specific claims itself; it delegates them to a tool and
 reports back what the tool actually returned.</p>
 <p>This page describes the system's structure. Deep dives into the math behind
-individual pieces live in their own pages: <a href="https://claude.ai/chat/VLM-Fine-Tuning">VLM Fine-Tuning</a>,
-<a href="https://claude.ai/chat/CNN-Style-Classifier">CNN Style Classifier</a>, <a href="https://claude.ai/chat/Dataset-and-ETL">Dataset and ETL</a>,
-and <a href="https://claude.ai/chat/Deployment">Deployment</a>.</p>
+individual pieces </p>
 <h2>System overview</h2>
 <pre><code>                              +-------------------+
                               |     Browser       |
@@ -168,9 +166,12 @@ never fabricates domain-specific claims itself; it delegates them to a tool and
 reports back what the tool actually returned.
 
 This page describes the system's structure. Deep dives into the math behind
-individual pieces live in their own pages: [[VLM Fine-Tuning](https://claude.ai/chat/VLM-Fine-Tuning)](VLM-Fine-Tuning),
-[[CNN Style Classifier](https://claude.ai/chat/CNN-Style-Classifier)](CNN-Style-Classifier), [[Dataset and ETL](https://claude.ai/chat/Dataset-and-ETL)](Dataset-and-ETL),
-and [[Deployment](https://claude.ai/chat/Deployment)](Deployment).
+individual pieces : 
+- [[VLM Fine-Tuning](https://huggingface.co/beaunix/Aegis-Art-Atelier-Qwen2.5-VL-7B)],  
+- [VLM Fine-Tuning](https://github.com/BeauBryanDev/melkov/tree/master/ml),
+- [CNN Style Classifier](https://github.com/BeauBryanDev/melkov/tree/master/ml), 
+- [Dataset and ETL](https://github.com/BeauBryanDev/melkov/tree/master/ETL),
+- [Deployment](https://melkov.tensorgeek.com/).
 
 ## System overview
 
