@@ -62,7 +62,7 @@ makes this fit in a fraction of the memory full fine-tuning would need.</p>
 <h2>The training objective</h2>
 <p>The model is trained with standard next-token cross-entropy, computed only
 over the caption tokens, conditioned on the image tokens and instruction that
-precede them in the sequence:</p>
+precede them in the sequence:
 <p>$$
 \mathcal{L} = -\frac{1}{T} \sum_{t=1}^{T} \log P_\theta\left(y_t \mid y_{&lt;t}, , x_{\text{image}}, , x_{\text{instruction}}\right)
 $$</p>
