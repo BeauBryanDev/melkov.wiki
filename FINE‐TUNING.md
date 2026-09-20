@@ -60,8 +60,8 @@ The backward pass only needs gradients with respect to $A$ and $B$ - the
 frozen base contributes no optimizer state at all, which is most of what
 makes this fit in a fraction of the memory full fine-tuning would need.</p>
 
-## The training objective
-
+<h2>The training objective</h2>
+<p>
 The model is trained with standard next-token cross-entropy, computed only
 over the caption tokens, conditioned on the image tokens and instruction that
 precede them in the sequence:
@@ -79,7 +79,7 @@ where $x_{\text{image}}$ is the sequence of visual tokens produced by the
 vision encoder and projector, and $y_{1..T}$ is the target caption. Loss
 on the image and instruction tokens themselves is masked out—the model is
 never penalized for not “predicting” the input.
-
+</p>
 <h2>Data pipeline decisions</h2>
 <p>Two decisions in how images reached the model mattered enough to call out
 explicitly:</p>
